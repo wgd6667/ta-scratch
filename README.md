@@ -1,20 +1,17 @@
-# wgd6667 · Technical Art
+# TA Workbench · 技术美术工作台
 
-**技术美术工具 / 实时渲染 / 资产管线**
+工具实验、资产检查和实时渲染笔记。把**做了什么、怎么验证、还差什么**放在同一页。
 
-关注从 DCC 工具到 Unreal 的游戏资产工作流：让建模检查、批量导出和 LookDev 更容易重复、验证和交付。
+## 01 / LOD：先看轮廓，再看面数
 
-![DCC 制作、资产校验、导出、引擎验证](assets/ta-pipeline.svg)
+[![相同视角的程序化圆环线框：左 480 三角面，右 100 三角面](assets/lod-study.svg)](notes/lod-study.md)
 
-| 方向 | 关注的实际问题 |
-| --- | --- |
-| **3ds Max · MAXScript / Python** | 建模与 UV 工具、LOD 和碰撞体检查、FBX 批量导出 |
-| **Unreal Engine · Niagara / HLSL** | 特效工具片段、场景 LookDev、引擎端资产验证 |
-| **Houdini · Python** | 程序化资产、图案与约束数据、WFC 工作流 |
+一样的相机和比例，只改变拓扑密度。这个示意用来对照外轮廓、内孔和曲面折角，不把面数当成优化结论。
 
-## 公开笔记
+[**打开实验记录 →**](notes/lod-study.md)
 
-- [游戏资产交付前检查清单](notes/asset-review-checklist.md)：从 DCC 检查到 UE 复核的一页参考。
-- [GitHub 主页](https://github.com/wgd6667)
+## 02 / 资产进引擎前，检查什么？
 
-*Technical art tooling for game assets, from DCC validation to real-time look development.*
+在 DCC 里核对 UV、材质槽和碰撞体，导出一份代表性资产，再去 Unreal 实际检查。需要复查的项目放在一张卡片上。
+
+[**打开资产检查卡 →**](notes/asset-review-checklist.md)
